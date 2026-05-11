@@ -13,7 +13,7 @@ import androidx.core.view.WindowInsetsCompat;
 
 public class MainActivity extends AppCompatActivity implements View.OnClickListener {
 
-    private Button b;
+    private Button b, b1;
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -26,10 +26,20 @@ public class MainActivity extends AppCompatActivity implements View.OnClickListe
         });
         b = findViewById(R.id.button);
         b.setOnClickListener(this);
+
+        b1 = findViewById(R.id.button5);
+        b1.setOnClickListener(this);
     }
 
     @Override
     public void onClick(View view) {
-        startActivity(new Intent(this, TelaJogo.class));
-    }
+        if (view == b{
+            startActivity(new Intent(this, TelaJogo.class));
+        }
+        if (view == b1) {
+            startActivity(new Intent(this, TelaCadastro));
+        }
+
+        }
+
 }
