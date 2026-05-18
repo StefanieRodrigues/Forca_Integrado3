@@ -33,11 +33,11 @@ public class MainActivity extends AppCompatActivity implements View.OnClickListe
 
     @Override
     public void onClick(View view) {
-        if (view == b{
+        if (view == b){
             startActivity(new Intent(this, TelaJogo.class));
         }
         if (view == b1) {
-            startActivity(new Intent(this, TelaCadastro));
+            startActivity(new Intent(this, TelaCadastro.class));
         }
 
         }
